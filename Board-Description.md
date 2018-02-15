@@ -1,4 +1,4 @@
-# 2 Motor Control Shield board description
+# 2 Board Description
 For a safe and sufficient motor control design, discrete components are needed. Some of them must be
 dedicated to the motor application and some to the NovalithIC™.
 Figure 4, Figure 5 and Figure 6 show the schematics plus the corresponding layout of the Motor Control Shield.
